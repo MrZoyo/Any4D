@@ -2,6 +2,7 @@
 checkpoints/
 local/
 reference_data/
+output/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
